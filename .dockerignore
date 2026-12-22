@@ -1,0 +1,5 @@
+.git
+.vscode
+venv
+.env
+**/__pycache__
